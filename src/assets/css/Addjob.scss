@@ -1,0 +1,41 @@
+@charset "utf-8";
+
+
+@mixin testbox($c){
+  border: 1px dotted blue;
+  background-color: $c;
+}
+// @include testbox(gray);
+.JobInput{
+  background-color: gray;
+  padding: 0 10%;
+  width: 80%;
+  >p{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    font-size: 24px;
+    line-height: 40px;
+    >input{
+      height: 30px;
+      width: 100%;
+      border-radius: 10px;
+      border: none;
+      text-indent: 20px;
+    }
+    >label{
+      display: inline-block;
+    }
+    #datetest{
+      width: 150px;
+      text-indent: 0%;
+      text-align: center;
+    }
+  }
+  .SubmitButton{
+    margin: 30px 10%;
+    width: 80%;
+    height: 40px;
+    border-radius: 10px;
+  }  
+}

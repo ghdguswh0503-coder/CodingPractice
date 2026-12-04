@@ -1,0 +1,44 @@
+@charset "utf-8";
+*{
+  margin: 0;
+  padding: 0;
+}
+ol, ul, li{
+  list-style: none;
+}
+a{
+  text-decoration: none;
+}
+//////////////////////////////////////////header
+header{
+  background-color: brown;
+  text-align: center;
+  height: 140px;
+  font-size: 24px;
+  font-weight: bold;
+  a{
+    color: #fff;
+  }
+}
+//////////////////////////////////////////nav
+nav{
+  width: 100%;
+  z-index: 10;
+  >ul{
+    display: flex;
+    justify-content: space-around;
+    >li{
+      padding: 10px 20px;
+      background-color: black;
+      color: #fff;
+    }
+  }
+}
+//////////////////////////////////////////footer
+footer{
+  padding: 40px;
+  height: 40px;
+  text-align: center;
+  background-color: black;
+  color: #fff;
+}

@@ -1,23 +1,27 @@
-import logo from './logo.svg';
-import './App.css';
+import './assets/css/Common.css';
+import Footer from './component/Footer';
+import Header from './component/Header';
+import Addjob from './pages/Addjob';
+import Login from './pages/Login';
+import Main from './pages/Main';
+import { BrowserRouter, Route, Routes } from 'react-router'
+import UserLogin from './pages/UserLogin';
+import BusinessLogin from './pages/BusinessLogin';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+      <BrowserRouter>
+      <Header/>
+        <Routes>
+          <Route path='/main' element={<Main/>}/>
+          <Route path='/login' element={<Login/>}/>
+          <Route path='/addjob' element={<Addjob/>}/>
+          <Route path='/userlogin' element={<UserLogin/>}/>
+          <Route path='/businesslogin' element={<BusinessLogin/>}/>
+        </Routes>  
+      <Footer/>
+      </BrowserRouter>
     </div>
   );
 }

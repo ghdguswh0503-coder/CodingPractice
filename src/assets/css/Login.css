@@ -1,0 +1,62 @@
+.Login {
+  background-color: orange;
+  border: 1px dotted blue;
+  width: 100%;
+}
+.Login .LoginIntro {
+  padding: 30px 0 0 0;
+  text-indent: 80px;
+  width: 1000px;
+  height: 400px;
+  margin: 0 auto;
+}
+.Login .LoginIntro .UserLoginWrap {
+  margin: 30px auto;
+  display: flex;
+  width: 830px;
+  justify-content: space-between;
+}
+.Login .LoginIntro .UserLoginWrap .UserLogin {
+  background-color: #fff;
+  border: 1px dotted blue;
+  width: 400px;
+  height: 150px;
+  color: #111;
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 1px 1px 3px #111;
+  transition: 0.3s;
+}
+.Login .LoginIntro .UserLoginWrap .UserLogin:hover {
+  transform: translateY(-1px);
+}
+.Login .LoginIntro .UserLoginWrap .UserLogin:active {
+  box-shadow: inset 2px 2px 3px #111;
+  transform: translatey(2px);
+}
+.Login .LoginIntro .UserLoginWrap .faUser, .Login .LoginIntro .UserLoginWrap .faBuilding {
+  font-size: 60px;
+  margin-right: 30px;
+}
+.Login .LoginIntro .UserLoginWrap .Txtbox {
+  margin-right: 30px;
+  text-indent: 0;
+  font-size: 24px;
+}
+.Login .LoginIntro .UserLoginWrap .Txtbox p {
+  font-size: 20px;
+  line-height: 18px;
+}
+.Testbackbutton {
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0 auto;
+  cursor: pointer;
+  border: 5px solid orange;
+  background-color: yellow;
+  width: 200px;
+  height: 80px;
+}/*# sourceMappingURL=Login.css.map */
