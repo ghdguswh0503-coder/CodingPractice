@@ -4,7 +4,10 @@ function Main() {
   return (
     <div>
       <main>
-        Main
+        <table>
+          <legend>asdf</legend>
+          
+        </table>
       </main>
     </div>
   )

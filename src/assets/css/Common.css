@@ -11,8 +11,19 @@ a {
   text-decoration: none;
 }
 
+.app {
+  position: relative;
+  margin: 0 auto;
+  width: 390px;
+  min-height: 844px;
+  height: 100%;
+  background-color: rgba(143, 142, 142, 0.3098039216);
+}
+
 header {
   background-color: brown;
+  position: absolute;
+  left: -50%;
   text-align: center;
   height: 140px;
   font-size: 24px;
@@ -28,6 +39,7 @@ nav {
 }
 nav > ul {
   display: flex;
+  flex-direction: column;
   justify-content: space-around;
 }
 nav > ul > li {
@@ -37,8 +49,11 @@ nav > ul > li {
 }
 
 footer {
-  padding: 40px;
+  position: absolute;
+  bottom: -80px;
+  padding: 20px 0;
   height: 40px;
+  width: 100%;
   text-align: center;
   background-color: black;
   color: #fff;

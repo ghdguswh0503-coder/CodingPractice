@@ -10,7 +10,7 @@ import BusinessLogin from './pages/BusinessLogin';
 
 function App() {
   return (
-    <div>
+    <div className='app'>
       <BrowserRouter>
       <Header/>
         <Routes>

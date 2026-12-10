@@ -9,6 +9,7 @@ function Nav() {
         <ul>
           <li><Link to='/main'>MAIN</Link></li>
           <li><Link to='/login'>LOGIN</Link></li>
+          <li><Link to='/userlogin'>userlogin</Link></li>
           <li><Link to='/addjob'>ADD JOB</Link></li>
         </ul>
       </nav>
