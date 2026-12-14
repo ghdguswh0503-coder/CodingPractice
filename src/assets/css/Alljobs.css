@@ -1,14 +1,21 @@
+main {
+  padding-top: 10px;
+  width: 100%;
+}
+
 .JobOutput {
-  background-color: red;
-  border: 1px dotted #333;
+  border: 3px solid #111;
+  border-radius: 10px;
+  background-color: #fff;
+  box-shadow: 0px 0px 2px #000;
   padding: 5px;
-  margin: 0 auto;
+  margin: 10px auto;
   width: 90%;
   position: relative;
+  text-indent: 5px;
+  cursor: pointer;
 }
 .JobOutput h3 {
-  background-color: #fff;
-  border: 1px dotted #333;
   width: 250px;
   height: 24px;
   font-size: 18px;
@@ -17,8 +24,6 @@
   overflow: hidden;
 }
 .JobOutput > p {
-  background-color: #fff;
-  border: 1px dotted #333;
   font-size: 14px;
 }
 .JobOutput > span {
@@ -28,13 +33,23 @@
   height: 24px;
 }
 .JobOutput .duedate {
-  background-color: yellow;
-  border: 1px dotted #333;
+  font-size: 12px;
+  border-radius: 25px;
+  line-height: 24px;
+  border: 2px solid #111;
+  text-indent: 0;
   right: 35px;
   width: 60px;
+  text-align: center;
 }
 .JobOutput .bookmark {
-  background-color: yellow;
-  border: 1px dotted #333;
+  font-size: 18px;
+  text-indent: 0;
   right: 5px;
+  width: 24px;
+  height: 28px;
+  text-align: center;
+  line-height: 24px;
+  color: grey;
+  text-shadow: 1px 1px 10px #000;
 }/*# sourceMappingURL=Alljobs.css.map */

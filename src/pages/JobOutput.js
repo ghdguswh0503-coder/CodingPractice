@@ -1,17 +1,16 @@
 import React from 'react'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import { faClock, faPiggyBank, faLocationDot } from '@fortawesome/free-solid-svg-icons'
-
-function JobOutput() {
+import { faClock, faPiggyBank, faLocationDot, faCalendar, faBookmark } from '@fortawesome/free-solid-svg-icons'
+function JobOutput({jobTitle, date, time, location, pay, duedate, bookmark}) {
   return (
     <div className='JobOutput'>
-      <h3 className='jobTitle'>제목제목 제목 제목 제목 제목제목제목</h3>
-      <p className='date'><FontAwesomeIcon icon={faClock} /> 날짜 날짜 날짜</p>
-      <p className='time'>(시계) 시간시간시간</p>
-      <p className='location'><FontAwesomeIcon icon={faLocationDot} /> 위치 위치 위치</p>
-      <p className='pay'><FontAwesomeIcon icon={faPiggyBank} /> 급여</p>
-      <span className='duedate'>마감일</span>
-      <span className='bookmark'>(북마크)저장</span>
+      <h3 className='jobTitle'>{jobTitle}</h3>
+      <p className='date'><FontAwesomeIcon icon={faCalendar} /> {date}</p>
+      <p className='time'><FontAwesomeIcon icon={faClock} /> {time}</p>
+      <p className='location'><FontAwesomeIcon icon={faLocationDot} /> {location}</p>
+      <p className='pay'><FontAwesomeIcon icon={faPiggyBank} /> {pay}</p>
+      <span className='duedate'>{duedate}</span>
+      <span className='bookmark'><FontAwesomeIcon icon={faBookmark} />{bookmark}</span>
     </div>
   )
 }

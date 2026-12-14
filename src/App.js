@@ -16,6 +16,8 @@ function App() {
     <div className='app'>
       <BrowserRouter>
       <Header/>
+
+       <main>
         <Routes>
           <Route path='/main' element={<Main/>}/>
           <Route path='/login' element={<Login/>}/>
@@ -25,6 +27,7 @@ function App() {
           <Route path='/maincalendar' element={<MainCalendar/>}/>
           <Route path='/alljobs' element={<Alljobs/>}/>
         </Routes>  
+       </main>
       <Footer/>
       </BrowserRouter>
     </div>

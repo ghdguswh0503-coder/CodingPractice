@@ -4,7 +4,9 @@
   background-color: $c;
   border: 1px dotted #333;
 }
-
+.mainbox{
+  position: relative;
+}
 .introbox{
   @include testbox(pink);
   width: 100%;
@@ -77,4 +79,10 @@ table{
   transform: translateX(-50%);
   border-radius: 0 0 5px 5px;
   cursor: pointer;
+}
+.jobHolder{
+  position: absolute;
+  top: 170px;
+  left: 50%;
+  transform: translateX(-50%);
 }

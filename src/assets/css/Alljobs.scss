@@ -4,15 +4,24 @@
   background-color: $c;
   border: 1px dotted #333;
 }
-
+main{
+  padding-top: 10px;
+  width: 100%;
+}
 .JobOutput{
-  @include testbox(red);
+  border: 3px solid #111;
+  border-radius: 10px;
+  background-color: #fff;
+  box-shadow: 0px 0px 2px #000;
+  // @include testbox(red);
   padding: 5px;
-  margin: 0 auto;
+  margin: 10px auto;
   width: 90%;
   position: relative;
+  text-indent: 5px;
+  cursor: pointer;
   h3{
-    @include testbox(#fff);
+    // @include testbox(#fff);
     width: 250px;
     height: 24px;
     font-size: 18px;
@@ -21,7 +30,7 @@
     overflow: hidden;
   }
   >p{
-    @include testbox(#fff); 
+    // @include testbox(#fff); 
     font-size: 14px;
   }
   >span{
@@ -31,12 +40,25 @@
     height: 24px;
   }
   .duedate{
-    @include testbox(yellow); 
+    font-size: 12px;
+    border-radius: 25px;
+    line-height: 24px;
+    border: 2px solid #111;
+    text-indent: 0;
+    // @include testbox(yellow); 
     right: 35px;
     width: 60px;
+    text-align: center;
   }
   .bookmark{
-    @include testbox(yellow); 
+    font-size: 18px;
+    text-indent: 0;
     right: 5px;
+    width: 24px;
+    height: 28px;
+    text-align: center;
+    line-height: 24px;
+    color: grey;
+    text-shadow: 1px 1px 10px #000;
   }
 }
