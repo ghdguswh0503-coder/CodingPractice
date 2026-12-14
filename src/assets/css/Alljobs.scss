@@ -1,0 +1,42 @@
+@charset "utf-8";
+
+@mixin testbox($c){
+  background-color: $c;
+  border: 1px dotted #333;
+}
+
+.JobOutput{
+  @include testbox(red);
+  padding: 5px;
+  margin: 0 auto;
+  width: 90%;
+  position: relative;
+  h3{
+    @include testbox(#fff);
+    width: 250px;
+    height: 24px;
+    font-size: 18px;
+    text-wrap: no-wrap;
+    line-height: 24px;
+    overflow: hidden;
+  }
+  >p{
+    @include testbox(#fff); 
+    font-size: 14px;
+  }
+  >span{
+    position: absolute;
+    top: 5px;
+    width: 24px;
+    height: 24px;
+  }
+  .duedate{
+    @include testbox(yellow); 
+    right: 35px;
+    width: 60px;
+  }
+  .bookmark{
+    @include testbox(yellow); 
+    right: 5px;
+  }
+}

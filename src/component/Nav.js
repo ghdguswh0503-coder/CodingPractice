@@ -11,6 +11,8 @@ function Nav() {
           <li><Link to='/login'>LOGIN</Link></li>
           <li><Link to='/userlogin'>userlogin</Link></li>
           <li><Link to='/addjob'>ADD JOB</Link></li>
+          <li><Link to='/alljobs'>ALL JOBS</Link></li>
+          <li><Link to='/maincalendar'>MAIN CALENDAR</Link></li>
         </ul>
       </nav>
     </div>

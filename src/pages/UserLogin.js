@@ -23,7 +23,7 @@ function UserLogin() {
             <FontAwesomeIcon icon={faFontAwesome} />
             계정으로 계속하기
           </p>
-          <span>또는</span>
+          <span className='divider'>또는</span>
           <p>
             <FontAwesomeIcon icon={faPhone} />
             전화번호로 계속하기

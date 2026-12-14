@@ -1,0 +1,40 @@
+.JobOutput {
+  background-color: red;
+  border: 1px dotted #333;
+  padding: 5px;
+  margin: 0 auto;
+  width: 90%;
+  position: relative;
+}
+.JobOutput h3 {
+  background-color: #fff;
+  border: 1px dotted #333;
+  width: 250px;
+  height: 24px;
+  font-size: 18px;
+  text-wrap: no-wrap;
+  line-height: 24px;
+  overflow: hidden;
+}
+.JobOutput > p {
+  background-color: #fff;
+  border: 1px dotted #333;
+  font-size: 14px;
+}
+.JobOutput > span {
+  position: absolute;
+  top: 5px;
+  width: 24px;
+  height: 24px;
+}
+.JobOutput .duedate {
+  background-color: yellow;
+  border: 1px dotted #333;
+  right: 35px;
+  width: 60px;
+}
+.JobOutput .bookmark {
+  background-color: yellow;
+  border: 1px dotted #333;
+  right: 5px;
+}/*# sourceMappingURL=Alljobs.css.map */

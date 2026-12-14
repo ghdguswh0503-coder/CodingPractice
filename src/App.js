@@ -7,6 +7,9 @@ import Main from './pages/Main';
 import { BrowserRouter, Route, Routes } from 'react-router'
 import UserLogin from './pages/UserLogin';
 import BusinessLogin from './pages/BusinessLogin';
+import MainCalendar from './pages/MainCalendar';
+// import JobOutput from './pages/JobOutput';
+import Alljobs from './pages/Alljobs';
 
 function App() {
   return (
@@ -19,6 +22,8 @@ function App() {
           <Route path='/addjob' element={<Addjob/>}/>
           <Route path='/userlogin' element={<UserLogin/>}/>
           <Route path='/businesslogin' element={<BusinessLogin/>}/>
+          <Route path='/maincalendar' element={<MainCalendar/>}/>
+          <Route path='/alljobs' element={<Alljobs/>}/>
         </Routes>  
       <Footer/>
       </BrowserRouter>
