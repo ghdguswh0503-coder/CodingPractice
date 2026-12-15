@@ -10,6 +10,7 @@ import BusinessLogin from './pages/BusinessLogin';
 import MainCalendar from './pages/MainCalendar';
 // import JobOutput from './pages/JobOutput';
 import Alljobs from './pages/Alljobs';
+import Profile from './pages/Profile';
 
 function App() {
   return (
@@ -17,7 +18,7 @@ function App() {
       <BrowserRouter>
       <Header/>
 
-       <main>
+      <main>
         <Routes>
           <Route path='/main' element={<Main/>}/>
           <Route path='/login' element={<Login/>}/>
@@ -26,8 +27,9 @@ function App() {
           <Route path='/businesslogin' element={<BusinessLogin/>}/>
           <Route path='/maincalendar' element={<MainCalendar/>}/>
           <Route path='/alljobs' element={<Alljobs/>}/>
+          <Route path='/profile' element={<Profile/>}/>
         </Routes>  
-       </main>
+      </main>
       <Footer/>
       </BrowserRouter>
     </div>

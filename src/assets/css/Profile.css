@@ -1,0 +1,72 @@
+.Profile {
+  background-color: #fff;
+  border: 1px dotted #000;
+  width: 100%;
+  padding-top: 10px;
+}
+.Profile .TopBox {
+  height: 100%;
+  background-color: green;
+  width: 95%;
+  margin: 0 auto;
+}
+.Profile .TopBox .line1 {
+  height: 50px;
+  display: flex;
+  font-size: 24px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 10px;
+}
+.Profile .TopBox .line1 :last-child {
+  font-size: 35px;
+  width: 50px;
+}
+.Profile .TopBox .line2 {
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: 100px;
+  align-items: center;
+  padding: 0 10px;
+  box-sizing: border-box;
+}
+.Profile .TopBox .line2 .profileImage {
+  background-color: orange;
+  border: 1px dotted #000;
+  width: 80px;
+  height: 80px;
+}
+.Profile .TopBox .line2 > p {
+  padding: 0 0 0 10px;
+  color: #000;
+  font-size: 20px;
+  font-weight: bolder;
+}
+.Profile .TopBox .line2 > p:nth-child(3) {
+  color: #333;
+  padding-left: 5px;
+  font-size: 14px;
+}
+.Profile .TopBox .line2 .profileMore {
+  position: absolute;
+  right: 10px;
+  font-size: 24px;
+  font-weight: bolder;
+}
+.Profile .TopBox .ratingGrid {
+  display: grid;
+  grid-template-columns: repeat(4, auto);
+  text-align: center;
+}
+.Profile .TopBox .ratingGrid > p {
+  height: 50px;
+  border: 1px solid #999;
+}
+.Profile .MiddleBox {
+  background-color: purple;
+  border: 1px dotted #000;
+  width: 95%;
+  margin: 0 auto;
+  height: 140px;
+}/*# sourceMappingURL=Profile.css.map */
