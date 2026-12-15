@@ -112,7 +112,7 @@
         border: 1px solid #111;
         border-radius: 35px;
         line-height: 16px;
-        padding: 10px 90px;
+        padding: 16px 90px;
         display: flex;
         justify-content: space-between;
         margin: 5px auto;
@@ -121,3 +121,17 @@
     }
   }
 }///////userloginpage
+
+
+
+  .divider {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .divider::before,
+  .divider::after {
+    content: "";
+    flex: 1;
+    border-top: 1px solid currentColor;
+  }

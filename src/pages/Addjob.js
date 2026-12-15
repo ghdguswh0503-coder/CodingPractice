@@ -7,7 +7,7 @@ function Addjob() {
   return (
     <div>
       <JobInput/>
-      <JobOutput/>
+      {/* <JobOutput/> */}
     </div>
   )
 }
