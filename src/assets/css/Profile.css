@@ -5,8 +5,10 @@
   padding-top: 10px;
 }
 .Profile .TopBox {
+  border-radius: 15px;
+  border: 2px solid #333;
   height: 100%;
-  background-color: green;
+  overflow: hidden;
   width: 95%;
   margin: 0 auto;
 }
@@ -64,9 +66,47 @@
   border: 1px solid #999;
 }
 .Profile .MiddleBox {
-  background-color: purple;
-  border: 1px dotted #000;
+  background-color: #fff;
+  border: 2px solid #333;
+  border-radius: 15px;
+  box-sizing: border-box;
+  width: 95%;
+  margin: 10px auto;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.Profile .MiddleBox .middleInnerbox {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #999;
+  border-radius: 10px;
+}
+.Profile .MiddleBox .middleInnerbox > span {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  padding: 2px 12px 0 0;
+  font-size: 12px;
+}
+.Profile .MiddleBox .middleInnerbox > span:first-child {
+  padding-right: 0px;
+  font-size: 16px;
+}
+.Profile .MiddleBox .middleInnerbox > span p {
+  font-size: 12px;
+}
+.Profile .profileEtc {
   width: 95%;
   margin: 0 auto;
-  height: 140px;
+  position: relative;
+  display: flex;
+  padding: 5px 0;
+  border-bottom: 1px solid #ccc;
+}
+.Profile .profileEtc > p:nth-child(3) {
+  position: absolute;
+  right: 0;
 }/*# sourceMappingURL=Profile.css.map */

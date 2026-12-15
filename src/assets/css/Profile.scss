@@ -4,18 +4,19 @@
   background-color: $c;
   border: 1px dotted #000; 
 }
-@mixin center{
+@mixin center($n:0){
   width: 95%;
-  margin: 0 auto;
+  margin: $n auto;
 }
 .Profile{
   @include testbox(#fff);
   width: 100%;
   padding-top: 10px;
   .TopBox{
-    
+    border-radius: 15px;
+    border: 2px solid #333;
     height: 100%;
-    background-color: green;
+    overflow: hidden;
     @include center();
     .line1{
       // @include testbox(pink);
@@ -73,9 +74,49 @@
     }
   }
   .MiddleBox{
-    @include testbox(purple);
-    @include center();
-    height: 140px;
-    
+    background-color: #fff;
+    border: 2px solid #333;
+    border-radius: 15px;
+    box-sizing: border-box;
+    @include center(10px);
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    .middleInnerbox{
+      box-sizing: border-box;
+      width: 100%;
+      padding: 8px 10px;
+      border: 1px solid #999;
+      border-radius: 10px;
+      >span{
+        display: flex;
+        justify-content: space-between;
+        align-items: end;
+        padding: 2px 12px 0 0;
+        font-size: 12px;
+        &:first-child{
+          // @include testbox(red);
+          padding-right: 0px;
+          font-size: 16px
+        }
+        p{
+          font-size: 12px;
+        }
+      }
+    }
   }
+  .profileEtc{
+    @include center();
+    // @include testbox(blue);
+    position: relative;
+    display: flex;
+    padding: 5px 0;
+    border-bottom: 1px solid #ccc;
+    >p:nth-child(3){
+      position: absolute;
+      right: 0;
+    }
+  }                                   
+
 }

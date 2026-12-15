@@ -90,6 +90,10 @@
   border: 1px dotted blue;
   width: 100%;
 }
+.UserLoginPage .loginType .phoneNumLogin > span {
+  width: 100%;
+  text-align: center;
+}
 .UserLoginPage .loginType .phoneNumLogin > p {
   background-color: orange;
   border: 1px dotted blue;

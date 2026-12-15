@@ -31,12 +31,20 @@ function Profile() {
 
       <div className="MiddleBox">
         <div className="middleInnerbox">
-        <h4>급여(정산)관리</h4>
-        <p>전체보기 &gt;</p>
-        </div>
-        <div className="middleInnerbox">
+         <span className='title'>
+          <h4>급여(정산)관리</h4>
+          <p>전체보기 &gt;</p>
+         </span>
+         
+            
+          <span>
           <p>예정 급여</p>
+          <p>10,000원</p>
+          </span>
+          <span>
           <p>이번달 총 수익</p>
+          <p>10,000원</p>
+          </span>
         </div>
       </div>
       <div className="profileEtc">
