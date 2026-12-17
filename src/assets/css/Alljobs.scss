@@ -7,13 +7,30 @@
 main{
   padding-top: 10px;
   width: 100%;
+  .Alljobs{
+    width: 90%;
+    font-size: 22px;
+    font-weight: bold;
+    height: fit-content;
+    margin: 0 auto 15px auto;
+    display: flex;
+    padding-bottom: 5px;
+    border-bottom: 3px solid #ccc;
+    // @include testbox(red);
+    justify-content: space-between;
+    select{
+      border-radius: 50px;
+      padding: 4px 8px;
+      text-align: center;
+
+    }
+  }
 }
 .JobOutput{
   border: 3px solid #111;
   border-radius: 10px;
   background-color: #fff;
   box-shadow: 0px 0px 2px #000;
-  // @include testbox(red);
   padding: 5px;
   margin: 10px auto;
   width: 90%;
@@ -21,7 +38,7 @@ main{
   text-indent: 5px;
   cursor: pointer;
   h3{
-    // @include testbox(#fff);
+    @include testbox(red);
     width: 250px;
     height: 24px;
     font-size: 18px;
@@ -31,23 +48,32 @@ main{
   }
   >p{
     // @include testbox(#fff); 
-    font-size: 14px;
+    
+    font-size: 12px;
+    color: #333;
+    >span{
+      margin-left: 5px;
+      font-size: 13px;
+    }
   }
   >span{
+    @include testbox(red);
     position: absolute;
     top: 5px;
     width: 24px;
     height: 24px;
   }
-  .duedate{
+  .companyName{
     font-size: 12px;
     border-radius: 25px;
     line-height: 24px;
     border: 2px solid #111;
     text-indent: 0;
-    // @include testbox(yellow); 
+    // @include testbox(yellow);
     right: 35px;
-    width: 60px;
+    width: auto;
+    padding: 0 10px;
+    white-space: nowrap;
     text-align: center;
   }
   .bookmark{

@@ -3,60 +3,66 @@
     "id": 1,
     "jobTitle": "카페 주말 바리스타 모집",
     "date": "12-26, 12-27 (토, 일)",
+    "days": 2,
     "time": "09:00 - 15:00",
     "location": "서울 마포구",
     "pay": "시급 11,000원 (일급 66,000원)",
-    "duedate": "12-20",
+    "companyName": "김서준 커피",
     "bookmarked": false
   },
   {
     "id": 2,
     "jobTitle": "편의점 야간 근무자 구합니다",
     "date": "12-28, 12-30, 01-01 (월, 수, 금)",
+    "days": 3,
     "time": "22:00 - 06:00",
     "location": "서울 관악구",
     "pay": "시급 12,500원 (일급 100,000원)",
-    "duedate": "12-24",
+    "companyName": "이하윤 마트",
     "bookmarked": true
   },
   {
     "id": 3,
     "jobTitle": "초등 수학 과외 선생님",
     "date": "01-05, 01-07 (화, 목)",
+    "days": 2,
     "time": "17:00 - 19:00",
     "location": "경기 성남시 분당구",
     "pay": "시급 25,000원 (일급 50,000원)",
-    "duedate": "12-31",
+    "companyName": "박지우 교육",
     "bookmarked": false
   },
   {
     "id": 4,
     "jobTitle": "레스토랑 홀 서빙 직원",
     "date": "01-08, 01-09, 01-10 (금, 토, 일)",
+    "days": 3,
     "time": "17:00 - 22:00",
     "location": "부산 해운대구",
     "pay": "시급 11,500원 (일급 57,500원)",
-    "duedate": "01-05",
+    "companyName": "최민재 식당",
     "bookmarked": false
   },
   {
     "id": 5,
     "jobTitle": "물류센터 단기 포장 알바",
     "date": "12-21 - 12-31 (월 - 목)",
+    "days": 11,
     "time": "08:00 - 17:00",
     "location": "인천 서구",
     "pay": "일급 100,000원",
-    "duedate": "12-18",
+    "companyName": "정예린 물류",
     "bookmarked": true
   },
   {
     "id": 6,
     "jobTitle": "영화관 매표 및 안내 스태프",
     "date": "01-16, 01-17 (토, 일)",
+    "days": 2,
     "time": "13:00 - 21:00",
     "location": "대전 유성구",
     "pay": "시급 10,800원 (일급 86,400원)",
-    "duedate": "01-10",
+    "companyName": "강도현 시네마",
     "bookmarked": false
   }
 ]
